@@ -12,29 +12,6 @@
 
 ## Profile Dashboard
 
-### Repository overview
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><h2>30</h2>Total repositories</td>
-    <td align="center"><h2>28</h2>Public repositories</td>
-    <td align="center"><h2>2</h2>Private repositories</td>
-  </tr>
-  <tr>
-    <td align="center"><h2>27</h2>Public project repositories</td>
-    <td align="center"><h2>1</h2>Profile repository</td>
-    <td align="center"><h2>0</h2>Archived repositories</td>
-  </tr>
-</table>
-</div>
-
-| Visibility | Repositories | Share of total |
-| :--- | ---: | ---: |
-| Public | 28 | 93.3% |
-| Private | 2 | 6.7% |
-| **Total** | **30** | **100%** |
-
 ### Projects by domain
 
 <div align="center">
@@ -67,7 +44,7 @@
   <a href="https://github.com/amitsingh2315"><strong>GitHub activity</strong></a>
 </p>
 
-<sub>Portfolio snapshot: December 17, 2026. Repository overview includes all owned repositories. Domain distribution covers the 27 public project repositories only. Private repository names and contents are not displayed.</sub>
+<sub>Portfolio snapshot: December 17, 2026. Domain distribution covers public project repositories only; the profile README and private repositories are excluded.</sub>
 
 ---
 
