@@ -1,265 +1,131 @@
-# 👋 Welcome to My GitHub Profile
+<h1 align="center">Amit Singh</h1>
+<p align="center"><strong>AI/ML Developer · Generative AI · Data Science · Full-Stack Development</strong></p>
+<p align="center">Building intelligent applications, automation workflows, and data-driven solutions.</p>
 
-**AI/ML Engineer | Full Stack Developer | LLM & NLP Specialist**
-
-I'm passionate about building intelligent solutions using Machine Learning, NLP, and Large Language Models. My work spans from AI automation to full-stack web applications.
-
----
-
-## 📊 Profile Dashboard
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amitsingh2315&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amitsingh2315&layout=compact&theme=radical)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=amitsingh2315&theme=radical)
-
-</div>
+<p align="center">
+  <a href="https://github.com/amitsingh2315">GitHub Profile</a> &nbsp;·&nbsp;
+  <a href="https://github.com/amitsingh2315?tab=repositories">All Public Repositories</a> &nbsp;·&nbsp;
+  <a href="mailto:kamitsingh2315@gmail.com">Email</a>
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## About Me
 
-### 🤖 AI & Machine Learning
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[Autonomous Insurance Claims Processing Agent](-Autonomous-Insurance-Claims-Processing-Agent)** | AI-powered claims processing automation | Python, AI/ML |
-| **[AI Automation](AI-automation)** | Intelligent automation workflows | Python |
-| **[AI-based ATS Resume Analyzer](AI-based-ATS-Resume-Analyzer)** | Resume analysis using ATS algorithms | Python, NLP |
+I develop AI-powered applications that connect machine learning, large language models, and practical software engineering. My interests span agentic AI, retrieval-augmented generation (RAG), document intelligence, predictive analytics, and end-to-end application development.
 
-### 💬 NLP & Chatbots
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[College Chatbot](college-chatbot)** | Intelligent college information chatbot with RAG | Python, NLP, LangChain |
-| **[College Chatbot Chain](college-chatbot-chain)** | Advanced chatbot with chain prompting | Python, LLM |
-| **[Sentiment Analysis](sentiment)** | Real-time sentiment classification | Python, NLP |
+- **AI engineering:** LLM applications, AI agents, RAG, NLP, and workflow automation.
+- **Data science:** Data extraction, exploratory analysis, feature engineering, and predictive modeling.
+- **Software development:** API-driven applications, backend services, and real-time web experiences.
+- **Current focus:** OCR and document understanding, structured information extraction, evidence-based validation, and local AI inference.
 
-### 🎫 Web Applications
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[AI Ticket System (Node.js)](ai-Ticket-Node-js)** | Ticket management with AI integration | JavaScript, Node.js |
-| **[AI Ticket (aitickett)](aitickett)** | AI-powered ticketing platform | JavaScript |
-| **[Random Video Chat](random-video-chat-5)** | P2P video chat startup | JavaScript, WebRTC |
-| **[Random Video Chat Live](random-video-chat-live)** | Production video chat application | JavaScript |
-| **[Recipe App](recipe-app)** | Full-stack recipe discovery application | JavaScript |
-| **[AI Query](ai-QUERY)** | Natural language database queries | JavaScript |
+## Selected Projects
 
-### 📈 Data Science & Predictive Analytics
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[Customer Churn Prediction](customer-churn-prediction)** | Predictive churn analysis model | Python, ML, Jupyter |
-| **[Diabetes Prediction](Diabetes-Prediction)** | Medical prediction model | Python, ML |
-| **[Algerian Forest Fires](Algerian-forest-fires-)** | Fire prediction analysis | Python, Data Science |
-| **[Internal Marks Prediction](Internal-Marks-Prediction)** | Academic performance forecasting | Python, ML, Jupyter |
-| **[Internal Mark Prediction Live](Internal-Mark-Prediction-live)** | Live prediction platform | HTML, Python, Flask |
+| Project | Focus |
+| :--- | :--- |
+| [Autonomous Insurance Claims Processing Agent](https://github.com/amitsingh2315/-Autonomous-Insurance-Claims-Processing-Agent) | AI-assisted insurance claims automation |
+| [College Chatbot — Agentic RAG](https://github.com/amitsingh2315/college-chatbot-chain-agent-rag) | Conversational AI, retrieval, and agent workflows |
+| [AI-Based ATS Resume Analyzer](https://github.com/amitsingh2315/AI-based-ATS-Resume-Analyz) | AI-assisted resume analysis and ATS evaluation |
+| [GeM Product Scraper](https://github.com/amitsingh2315/gem-product-scraper) | Resumable e-commerce data extraction with JSONL and CSV exports |
+| [Customer Churn Prediction](https://github.com/amitsingh2315/customer-churn-prediction) | Machine learning for customer retention analytics |
+| [AI Ticketing System — Node.js](https://github.com/amitsingh2315/ai-Ticket-Node-js) | AI-integrated ticket management application |
+| [AP Invoice Processing Assistant](https://github.com/amitsingh2315/AP-Invoice-Processing-Assistant) | Accounts payable and invoice processing automation |
+| [Greenpack ERP Compliance Services AI](https://github.com/amitsingh2315/Greenpack-ERP-Compliance-Services-AI) | AI-assisted ERP and compliance workflows |
 
-### 🛒 Web Scraping & Tools
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[Amazon Web Scraping](amazon-web-scraping-python-ipynb)** | E-commerce data extraction | Python, Selenium, BeautifulSoup |
+## Technical Toolkit
 
-### 🏢 Enterprise Solutions
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[Greenpack ERP Compliance Services](Greenpack-ERP-Compliance-Services-AI)** | ERP compliance automation | HTML, Python, AI |
+| Area | Technologies and concepts |
+| :--- | :--- |
+| Programming | Python, JavaScript, SQL, HTML, CSS |
+| Generative AI | LLMs, LangChain, Hugging Face Transformers, RAG, AI agents, prompt engineering |
+| Document Intelligence | OCR, vision-language models, structured JSON extraction, schema validation |
+| Machine Learning | Scikit-learn, PyTorch, TensorFlow, classification, regression, model evaluation |
+| Data Science | Pandas, NumPy, Jupyter, Matplotlib, Seaborn |
+| Web & APIs | Flask, FastAPI, Node.js, Express, REST APIs, WebRTC |
+| Data Extraction | Selenium, BeautifulSoup, web scraping, data cleaning |
+| Development Tools | Git, GitHub, VS Code, Docker, Ollama |
 
----
+## Project Portfolio
 
-## 🛠️ Technical Skills
+The following collection includes my public project repositories, grouped by their primary focus. Related versions and experiments are kept together.
 
-### Programming Languages
-```
-Python    ████████████████░░ 90%
-JavaScript ███████████░░░░░░░ 70%
-HTML/CSS  ███████████░░░░░░░ 70%
-SQL       █████████░░░░░░░░░ 60%
-```
+<details open>
+<summary><strong>AI Agents, Automation & Enterprise Applications</strong></summary>
 
-### Expertise Areas
+| Repository | Focus |
+| :--- | :--- |
+| [Autonomous Insurance Claims Processing Agent](https://github.com/amitsingh2315/-Autonomous-Insurance-Claims-Processing-Agent) | Insurance automation |
+| [AI Automation](https://github.com/amitsingh2315/AI-automation) | AI workflows |
+| [AI Automation Developer Hackathon](https://github.com/amitsingh2315/AI-Automation-Developer-Hackathon) | Hackathon automation project |
+| [AP Invoice Processing Assistant](https://github.com/amitsingh2315/AP-Invoice-Processing-Assistant) | Invoice processing |
+| [Greenpack ERP Compliance Services AI](https://github.com/amitsingh2315/Greenpack-ERP-Compliance-Services-AI) | ERP compliance |
 
-#### 🤖 AI & Machine Learning
-- Machine Learning Models (Classification, Regression, Clustering)
-- Deep Learning (TensorFlow, PyTorch)
-- Feature Engineering & Model Evaluation
-- Scikit-learn, XGBoost, LightGBM
+</details>
 
-#### 💬 NLP & LLM
-- Natural Language Processing (NLTK, spaCy)
-- Large Language Models (LangChain, HuggingFace)
-- Retrieval-Augmented Generation (RAG)
-- Chatbot Development & Fine-tuning
-- Vector Databases (FAISS, Chroma)
+<details open>
+<summary><strong>Generative AI, NLP & Chatbots</strong></summary>
 
-#### 🌐 Web Development
-- Backend: Flask, FastAPI, Node.js, Express
-- Frontend: HTML, CSS, JavaScript
-- Real-time Applications: WebRTC
-- Full-stack Development
+| Repository | Focus |
+| :--- | :--- |
+| [College Chatbot — Agentic RAG](https://github.com/amitsingh2315/college-chatbot-chain-agent-rag) | Agent-based retrieval workflows |
+| [College Chatbot — Chain](https://github.com/amitsingh2315/college-chatbot-chain) | Chatbot chains |
+| [College Chatbot](https://github.com/amitsingh2315/college-chatbot) | College information assistant |
+| [ATS Resume Analyzer](https://github.com/amitsingh2315/AI-based-ATS-Resume-Analyz) | Resume analysis |
+| [Sentiment Analysis](https://github.com/amitsingh2315/sentiment1) | Text sentiment classification |
+| [AI Query](https://github.com/amitsingh2315/ai-QUERY) | AI query application |
 
-#### 📊 Data Science & Analytics
-- Data Analysis (Pandas, NumPy)
-- Data Visualization (Matplotlib, Seaborn)
-- Statistical Analysis
-- Jupyter Notebook Development
+</details>
 
-#### 🔄 Automation & Tools
-- Web Scraping (Selenium, BeautifulSoup)
-- Workflow Automation
-- RPA Development
-- CI/CD Integration
+<details>
+<summary><strong>Machine Learning & Computer Vision</strong></summary>
 
-### Libraries & Frameworks
-- **ML/AI**: Scikit-learn, TensorFlow, PyTorch, XGBoost
-- **NLP**: NLTK, spaCy, Transformers, LangChain
-- **Data**: Pandas, NumPy, Matplotlib, Seaborn, Plotly
-- **Web**: Flask, FastAPI, Express, Django
-- **Database**: SQLAlchemy, MongoDB, PostgreSQL
-- **Deployment**: Docker, AWS, Render
+| Repository | Focus |
+| :--- | :--- |
+| [Customer Churn Prediction](https://github.com/amitsingh2315/customer-churn-prediction) | Churn modeling |
+| [Diabetes Prediction](https://github.com/amitsingh2315/Diabetes-Prediction) | Predictive modeling |
+| [Algerian Forest Fires](https://github.com/amitsingh2315/Algerian-forest-fires-) | Forest fire data analysis |
+| [Internal Marks Prediction](https://github.com/amitsingh2315/Internal-Marks-Prediction) | Academic performance prediction |
+| [Internal Mark Prediction — Live Application](https://github.com/amitsingh2315/Internal-Mark-Prediction-live) | Prediction application |
+| [OpenCV](https://github.com/amitsingh2315/open-cv-) | Computer vision experiments |
 
----
+</details>
 
-## 📈 Project Statistics
+<details>
+<summary><strong>Data Extraction & Analytics</strong></summary>
 
-```
-┌─────────────────────────────────────┐
-│ TOTAL REPOSITORIES:          22     │
-│ PRIMARY LANGUAGES:           3      │
-│ FOCUS AREAS:                 5      │
-└─────────────────────────────────────┘
+| Repository | Focus |
+| :--- | :--- |
+| [GeM Product Scraper](https://github.com/amitsingh2315/gem-product-scraper) | Government e-Marketplace product data |
+| [Amazon Web Scraping](https://github.com/amitsingh2315/amazon-web-scraping-python-ipynb) | E-commerce data extraction |
+| [Finance](https://github.com/amitsingh2315/finance) | Finance project repository |
+| [Fin1](https://github.com/amitsingh2315/fin1) | Finance-related experiments |
 
-Language Distribution:
-├─ Python Projects:              10+
-├─ JavaScript/Node.js:            7+
-├─ Web-based (HTML):              8+
-└─ Jupyter Notebooks:             6+
+</details>
 
-Project Categories:
-├─ AI/ML/LLM:                     6
-├─ Web Applications:              5
-├─ Data Science:                  4
-├─ NLP/Chatbots:                  3
-├─ Enterprise Solutions:          2
-└─ Utilities/Tools:               2
-```
+<details>
+<summary><strong>Full-Stack & Real-Time Applications</strong></summary>
 
----
+| Repository | Focus |
+| :--- | :--- |
+| [AI Ticket System — Node.js](https://github.com/amitsingh2315/ai-Ticket-Node-js) | AI ticketing |
+| [AI Ticket](https://github.com/amitsingh2315/aitickett) | Ticketing application |
+| [Random Video Chat](https://github.com/amitsingh2315/random-video-chat-5) | Real-time video communication |
+| [Random Video Chat — Live Version](https://github.com/amitsingh2315/random-video-chat-live) | Video chat application |
+| [Recipe App](https://github.com/amitsingh2315/recipe-app) | Recipe application |
+| [ITI College](https://github.com/amitsingh2315/ITI-college) | College project |
 
-## 💼 Professional Summary
+</details>
 
-### Experience
-- **Data Science Intern** @ BabyDinoIndia
-- **AI/ML Engineer** - Building production-grade ML applications
-- **Full Stack Developer** - End-to-end application development
+## Professional Background
 
-### Education
-- **B.Tech CSE** with **Minor in Data Science**
-- **IIT Guwahati**
+- Data Science internship experience at BabyDinoIndia.
+- B.Tech in Computer Science and Engineering with a minor in Data Science.
+- Interests include applied AI engineering, document intelligence, data automation, and full-stack software.
 
-### Current Focus
-- 🎯 Building Agentic AI systems
-- 🧠 Advanced LLM architectures
-- 📊 Production-grade ML deployment
-- 🚀 Scalable web applications
+## Connect & Collaborate
 
----
+I'm interested in collaborating on applied AI, intelligent automation, data science, and open-source software projects.
 
-## 🎯 Key Achievements
-
-✅ 22+ Active Projects  
-✅ 10+ Python-based ML/AI Projects  
-✅ 7+ JavaScript Web Applications  
-✅ 6+ Data Science Models  
-✅ 3+ Production-Ready Chatbots  
-✅ RAG System Implementation  
-✅ Full-Stack Development  
-✅ Enterprise Solutions  
-
----
-
-## 🔗 Quick Navigation
-
-### Most Popular Projects
-- 🌟 [College Chatbot](https://github.com/amitsingh2315/college-chatbot) - RAG-based AI assistant
-- 🎯 [AI Automation](https://github.com/amitsingh2315/AI-automation) - Intelligent workflows
-- 📈 [Sentiment Analysis](https://github.com/amitsingh2315/sentiment) - NLP classifier
-- 👤 [Resume Analyzer](https://github.com/amitsingh2315/AI-based-ATS-Resume-Analyzer) - ATS algorithm
-
-### By Technology
-- **Python Projects**: [View All](https://github.com/amitsingh2315?tab=repositories&language=python)
-- **JavaScript Projects**: [View All](https://github.com/amitsingh2315?tab=repositories&language=javascript)
-- **Data Science**: [View All](https://github.com/amitsingh2315?tab=repositories&language=jupyter%20notebook)
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-singh-49-251a200/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amitsingh2315)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamitsingh2315@gmail.com)
-
-</div>
-
----
-
-## 📚 Learning & Interests
-
-- **Cutting-edge Technologies**: 
-  - Advanced LLM architectures and fine-tuning
-  - Multimodal AI systems
-  - Agentic AI frameworks
-
-- **Production Systems**:
-  - Scalable ML infrastructure
-  - Real-time data processing
-  - Microservices architecture
-
-- **Innovation Areas**:
-  - AI-powered automation
-  - Intelligent search systems
-  - Voice & vision AI
-
----
-
-## 🤝 Open to Collaboration
-
-I'm actively looking to collaborate on:
-
-| Area | Interest Level |
-|------|---|
-| 🤖 AI/ML Projects | ⭐⭐⭐⭐⭐ |
-| 🌟 Startup Ideas | ⭐⭐⭐⭐⭐ |
-| 📊 Data Science | ⭐⭐⭐⭐⭐ |
-| 🌐 Web Development | ⭐⭐⭐⭐ |
-| 🚀 Open Source | ⭐⭐⭐⭐ |
-
----
-
-## 📊 Code Quality
-
-```
-Python Code Style: Black, Flake8
-Documentation: Docstrings, README-driven
-Testing: Unit & Integration Tests
-Version Control: Git, GitHub Workflow
-```
-
----
-
-<div align="center">
-
-### 🚀 Let's Build Something Amazing Together!
-
-**[⭐ Star My Repos](https://github.com/amitsingh2315) | [🔗 Connect](https://www.linkedin.com/in/amit-singh-49-251a200/) | [📧 Email Me](mailto:kamitsingh2315@gmail.com)**
-
-![Visitor Count](https://komarev.com/ghpvc/?username=amitsingh2315&color=blue)
-
-</div>
-
----
-
-*Last Updated: May 29, 2026*  
-*Continuously Learning & Building | Open Source Enthusiast | AI/ML Passionate*
+**Email:** [kamitsingh2315@gmail.com](mailto:kamitsingh2315@gmail.com)  
+**GitHub:** [@amitsingh2315](https://github.com/amitsingh2315)  
+**Portfolio:** [Explore public repositories](https://github.com/amitsingh2315?tab=repositories)
