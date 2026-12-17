@@ -10,6 +10,42 @@
 
 ---
 
+## Profile Dashboard
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><h2>27</h2>Public projects</td>
+    <td align="center"><h2>11</h2>AI &amp; GenAI projects</td>
+    <td align="center"><h2>6</h2>ML &amp; computer vision</td>
+  </tr>
+  <tr>
+    <td align="center"><h2>6</h2>Full-stack applications</td>
+    <td align="center"><h2>4</h2>Data &amp; analytics projects</td>
+    <td align="center"><h2>5</h2>Portfolio categories</td>
+  </tr>
+</table>
+</div>
+
+**Portfolio distribution**
+
+| Domain | Projects | Share |
+| :--- | ---: | :--- |
+| AI agents, automation & enterprise | 5 | `█████░░░░░░░░░░░░░░░░░░░░░░` 19% |
+| Generative AI, NLP & chatbots | 6 | `██████░░░░░░░░░░░░░░░░░░░░░` 22% |
+| Machine learning & computer vision | 6 | `██████░░░░░░░░░░░░░░░░░░░░░` 22% |
+| Data extraction & analytics | 4 | `████░░░░░░░░░░░░░░░░░░░░░░░` 15% |
+| Full-stack & real-time applications | 6 | `██████░░░░░░░░░░░░░░░░░░░░░` 22% |
+
+<p align="center">
+  <a href="https://github.com/amitsingh2315?tab=repositories"><strong>Explore repositories</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/amitsingh2315"><strong>GitHub activity</strong></a>
+</p>
+
+<sub>Portfolio snapshot: December 17, 2026. Counts exclude the profile README repository and private repositories.</sub>
+
+---
+
 ## About Me
 
 I develop AI-powered applications that connect machine learning, large language models, and practical software engineering. My interests span agentic AI, retrieval-augmented generation (RAG), document intelligence, predictive analytics, and end-to-end application development.
